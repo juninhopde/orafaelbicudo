@@ -33,7 +33,7 @@ window.DADOS = {
       etiqueta: "Bragança 02",
       cidade: "Bragança Paulista",
       endereco: "Av. Marcelo Stefani, 15 - Jaguari Cond. Empresarial, Jd. do Lago, Bragança Paulista - SP",
-      exclusivo: "Atendimento para todos os públicos.",
+      exclusivo: "",
       acesso: "Estacionamento no local.",
       // Confirmado: o Studio HOC usa o mesmo WhatsApp (+55 11 91709-8089).
       // (O número "11 914044-9555", passado antes, tinha um dígito a mais e foi descartado.)
